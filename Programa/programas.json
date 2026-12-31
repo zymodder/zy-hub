@@ -1,0 +1,12 @@
+[
+  {
+    "id": "anicraft",
+    "nome": "AniCraft",
+    "descricao": "Crie animações 2D com camadas, linha do tempo e quadros-chave. Alternativa gratuita ao Adobe Animate.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/anicraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "anicraft.png"
+  }
+]
