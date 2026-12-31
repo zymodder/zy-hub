@@ -14,6 +14,8 @@
 
 **Programas, scripts e desempenho. Tudo em português e num só lugar.**
 
+O ZY HUB e o ZY AUX são feitos em **Rust**, uma das linguagens de programação mais leves e rápidas do mundo.
+
 [Como é](#como-é) · [O que tem](#o-que-tem) · [Instalar](#instalar) · [Atualizações](#atualizações) · [Segurança](#segurança) · [Dúvidas](#dúvidas)
 
 </div>
@@ -105,3 +107,5 @@ O **Debloat completo** abre o [WinUtil](https://github.com/ChrisTitusTech/winuti
 ## Créditos
 
 [Stockfish](https://stockfishchess.org) (GPL-3.0), [WinUtil](https://github.com/ChrisTitusTech/winutil) e as fontes [Inter](https://rsms.me/inter/) e [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (OFL).
+
+<img src="arte/rodape.svg" width="100%" alt="Obrigado pela visita! Feito com carinho por Zy">
