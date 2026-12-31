@@ -520,5 +520,18 @@
     "desenho": "M8 6l-6 6 6 6M16 6l6 6-6 6",
     "aba": "scripts",
     "preco": "Adicionado pelo Zy"
+  },
+  {
+    "id": "ghost-spectre",
+    "nome": "Ghost Spectre",
+    "descricao": "O Ghost Spectre é uma versão modificada do Windows 11, criada para ser mais leve e rápida. Ele remove aplicativos e serviços considerados desnecessários, como OneDrive e telemetria, e dispensa requisitos como o TPM 2.0. O Ghost Spectre atualmente é o Windows mais leve e rápido para jogos.",
+    "link": "https://pixeldrain.com/u/SC8RYjC8",
+    "versao": "25H2 U10",
+    "origem": "site pixeldrain.com",
+    "pagina": true,
+    "icone": "ghost-spectre-7bb6ac5c.png",
+    "aba": "desempenho",
+    "preco": "Adicionado pelo Zy",
+    "tutorial": "https://www.youtube.com/watch?v=UDRJBp08nMc"
   }
 ]
