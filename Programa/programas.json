@@ -565,5 +565,15 @@
     "origem": "site revouninstaller.b-cdn.net",
     "icone": "revo-uninstaller-48680cab.png",
     "preco": "Adicionado pelo Zy"
+  },
+  {
+    "id": "americas-launcher-gta-vi",
+    "nome": "Americas Launcher GTA VI",
+    "descricao": "Instala automaticamente as ferramentas necessárias para executar os runners, incluindo Git, Visual Studio C++, Rust e PowerShell 7, quando necessário. Também oferece suporte a proxies e certificados personalizados - Launcher para jogar GTA VI",
+    "link": "https://github.com/isaac-btw/AmericasLauncher/releases/download/v3.7.1/AmericasLauncher-v3.7.1-win-x64.zip",
+    "versao": "3.7.1",
+    "origem": "site github.com",
+    "icone": "americas-launcher-gta-vi-efce599a.png",
+    "preco": "Adicionado pelo Zy"
   }
 ]
