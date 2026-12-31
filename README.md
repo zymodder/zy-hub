@@ -67,15 +67,6 @@ O ZY HUB avisa quando sai uma versão nova e mostra o que mudou. Você clica em 
 
 Dá para procurar na hora em **Configurações → Procurar atualização**. Se um programa novo não apareceu, use **Configurações → Atualizar biblioteca**. Tudo que já saiu está em [Versões](https://github.com/zymodder/zy-hub/releases).
 
-## Sua conta
-
-Na primeira vez, você cria uma conta com nome, foto e senha. Ela vale no ZY HUB e no ZY AUX. Depois é só clicar em **Entrar** no seu perfil, sem digitar a senha.
-
-- **O que fica no servidor:** o nome, a foto, as datas de criação e da última entrada e um código embaralhado da senha. Contra abuso, o seu endereço de internet também fica embaralhado por até um dia.
-- **A senha nunca é enviada nem guardada.** Se você esquecer, não dá para recuperar.
-- **Quem vê:** só o criador do ZY HUB vê o nome, a foto e as datas. Use a foto que quiser, não precisa ser do seu rosto.
-- **Sair:** em **Configurações → Sair da conta**, o perfil é apagado do seu PC.
-
 ## Segurança
 
 - **Pergunta antes.** Todo script explica o que faz e só roda depois que você confirma.
