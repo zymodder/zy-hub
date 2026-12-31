@@ -8,5 +8,322 @@
     "repositorio": "storytold/anicraft",
     "arquivo": "-windows-x64.msi",
     "icone": "anicraft.png"
+  },
+  {
+    "id": "photocraft",
+    "nome": "PhotoCraft",
+    "descricao": "Edite fotos com camadas, máscaras, pincéis e arquivos PSD. Alternativa gratuita ao Adobe Photoshop.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/photocraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "photocraft.png"
+  },
+  {
+    "id": "lightcraft",
+    "nome": "LightCraft",
+    "descricao": "Organize suas fotos e revele arquivos RAW sem mexer no original. Alternativa gratuita ao Adobe Lightroom.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/lightcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "lightcraft.png"
+  },
+  {
+    "id": "vectorcraft",
+    "nome": "VectorCraft",
+    "descricao": "Crie logos, ícones e ilustrações vetoriais. Alternativa gratuita ao Adobe Illustrator.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/vectorcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "vectorcraft.png"
+  },
+  {
+    "id": "designcraft",
+    "nome": "DesignCraft",
+    "descricao": "Monte revistas, folhetos e livros com páginas profissionais. Alternativa gratuita ao Adobe InDesign.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/designcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "designcraft.png"
+  },
+  {
+    "id": "filmcraft",
+    "nome": "FilmCraft",
+    "descricao": "Edite vídeos com cortes, efeitos, títulos, cor e som. Alternativa gratuita ao Adobe Premiere Pro.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/filmcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "filmcraft.png"
+  },
+  {
+    "id": "effectcraft",
+    "nome": "EffectCraft",
+    "descricao": "Faça efeitos visuais e animações para vídeo, com camadas e 3D. Alternativa gratuita ao Adobe After Effects.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/effectcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "effectcraft.png"
+  },
+  {
+    "id": "soundcraft",
+    "nome": "SoundCraft",
+    "descricao": "Grave, edite e mixe áudio em várias faixas, com MIDI e plugins. Alternativa gratuita ao Pro Tools.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/soundcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "soundcraft.png"
+  },
+  {
+    "id": "pdfcraft",
+    "nome": "PdfCraft",
+    "descricao": "Leia, edite, junte, divida e proteja arquivos PDF. Alternativa gratuita ao Adobe Acrobat.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/pdfcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "pdfcraft.png"
+  },
+  {
+    "id": "figcraft",
+    "nome": "FigCraft",
+    "descricao": "Desenhe telas de sites e aplicativos e faça protótipos. Alternativa gratuita ao Figma.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/figcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "figcraft.png"
+  },
+  {
+    "id": "texturecraft",
+    "nome": "TextureCraft",
+    "descricao": "Pinte texturas direto em modelos 3D, em camadas. Alternativa gratuita ao Adobe Substance 3D Painter.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/texturecraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "texturecraft.png"
+  },
+  {
+    "id": "materialcraft",
+    "nome": "MaterialCraft",
+    "descricao": "Crie materiais para jogos e 3D ligando blocos. Alternativa gratuita ao Adobe Substance 3D Designer.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/materialcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "materialcraft.png"
+  },
+  {
+    "id": "wordcraft",
+    "nome": "WordCraft",
+    "descricao": "Escreva textos, trabalhos e currículos, com suporte a .docx. Alternativa gratuita ao Microsoft Word.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/wordcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "wordcraft.png"
+  },
+  {
+    "id": "gridcraft",
+    "nome": "GridCraft",
+    "descricao": "Faça planilhas, contas e gráficos. Alternativa gratuita ao Microsoft Excel.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/gridcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "gridcraft.png"
+  },
+  {
+    "id": "deckcraft",
+    "nome": "DeckCraft",
+    "descricao": "Crie apresentações de slides, com suporte a .pptx. Alternativa gratuita ao Microsoft PowerPoint.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/deckcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "deckcraft.png"
+  },
+  {
+    "id": "mailcraft",
+    "nome": "MailCraft",
+    "descricao": "E-mail, calendário, contatos e tarefas em um só lugar. Alternativa gratuita ao Microsoft Outlook.",
+    "aviso": "Ainda está em fase de testes (beta), então pode ter falhas.",
+    "licenca": "Apache 2.0",
+    "repositorio": "UCSLabs/mailcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "mailcraft.png"
+  },
+  {
+    "id": "notecraft",
+    "nome": "NoteCraft",
+    "descricao": "Anote e organize tudo em cadernos, e importe do OneNote e do Obsidian. Alternativa gratuita ao Microsoft OneNote.",
+    "aviso": "Projeto novo, ainda no começo: pode ter falhas. Guarde cópia das notas importantes.",
+    "licenca": "Apache 2.0",
+    "repositorio": "AlienTechSoftware/notecraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "notecraft.png"
+  },
+  {
+    "id": "cadcraft",
+    "nome": "CADCraft",
+    "descricao": "Faça desenhos técnicos em 2D e 3D, com arquivos DXF. Alternativa gratuita ao AutoCAD.",
+    "aviso": "Ainda está em fase inicial (alpha), então pode ter falhas. Salve o seu trabalho sempre.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/cadcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "cadcraft.png"
+  },
+  {
+    "id": "solidcraft",
+    "nome": "SolidCraft",
+    "descricao": "Projete peças e montagens em 3D, com medidas que dá para mudar depois. Alternativa gratuita ao SolidWorks.",
+    "aviso": "",
+    "licenca": "Apache 2.0",
+    "repositorio": "tangency-labs/solidcraft",
+    "arquivo": "solidcraft-{versao}-windows-x64.msi",
+    "icone": "solidcraft.png"
+  },
+  {
+    "id": "stencilcraft",
+    "nome": "StencilCraft",
+    "descricao": "Prepare desenhos para máquinas de corte a laser, vinil e lâmina. Alternativa gratuita ao Silhouette Studio.",
+    "aviso": "Os criadores avisam que ele ainda não está pronto para uso. Baixe só para testar.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/stencilcraft",
+    "arquivo": "-windows-x64.msi",
+    "icone": "stencilcraft.png"
+  },
+  {
+    "id": "craft-anything",
+    "nome": "Craft Anything",
+    "descricao": "Veja como um site, app ou jogo funciona e crie a sua própria versão com ajuda de IA.",
+    "aviso": "Ainda está em fase inicial (alpha). Para criar, precisa de um agente de IA instalado no PC, como o Claude Code.",
+    "licenca": "MIT ou Apache 2.0",
+    "repositorio": "storytold/craft-anything",
+    "arquivo": "-windows-x64.msi",
+    "icone": "craft-anything.png"
+  },
+  {
+    "id": "rustyfiles",
+    "nome": "rustyfiles",
+    "descricao": "Gerenciador de arquivos rápido, com abas e dois painéis. Alternativa gratuita ao Explorador de Arquivos.",
+    "aviso": "",
+    "licenca": "MIT",
+    "repositorio": "gelenmedya/rustyfiles",
+    "arquivo": "-win-Setup.exe",
+    "icone": "rustyfiles.png"
+  },
+  {
+    "id": "argus",
+    "nome": "Argus",
+    "descricao": "Veja processos, temperatura, disco e placa de vídeo. Alternativa gratuita ao Gerenciador de Tarefas.",
+    "aviso": "",
+    "licenca": "AGPL 3.0",
+    "repositorio": "Ray-lea/Argus",
+    "arquivo": "_x64-setup.exe",
+    "icone": "argus.png"
+  },
+  {
+    "id": "rufus",
+    "nome": "Rufus",
+    "descricao": "Crie um pen drive para instalar o Windows ou o Linux.",
+    "aviso": "Ele apaga tudo o que está no pen drive. Salve seus arquivos antes.",
+    "licenca": "GPL 3.0",
+    "repositorio": "pbatard/rufus",
+    "arquivo": "rufus-{versao}.exe",
+    "icone": "rufus.png"
+  },
+  {
+    "id": "memreduct",
+    "nome": "Mem Reduct",
+    "descricao": "Acompanhe a memória RAM e libere espaço com um clique.",
+    "aviso": "O ganho varia e costuma ser temporário. Pede administrador para funcionar direito.",
+    "licenca": "GPL 3.0",
+    "repositorio": "henrypp/memreduct",
+    "arquivo": "-setup.exe",
+    "icone": "memreduct.png"
+  },
+  {
+    "id": "crystaldiskinfo",
+    "nome": "CrystalDiskInfo",
+    "descricao": "Veja a saúde e a temperatura do seu HD ou SSD.",
+    "aviso": "Vem em .zip: extraia a pasta e abra o DiskInfo64.exe.",
+    "licenca": "MIT",
+    "link": "https://sourceforge.net/projects/crystaldiskinfo/files/latest/download",
+    "versao": "Sempre a mais nova",
+    "origem": "SourceForge, onde o autor publica",
+    "icone": "crystaldiskinfo.png"
+  },
+  {
+    "id": "crystaldiskmark",
+    "nome": "CrystalDiskMark",
+    "descricao": "Meça a velocidade do seu HD ou SSD.",
+    "aviso": "Vem em .zip: extraia a pasta e abra o DiskMark64.exe.",
+    "licenca": "MIT",
+    "link": "https://sourceforge.net/projects/crystaldiskmark/files/latest/download",
+    "versao": "Sempre a mais nova",
+    "origem": "SourceForge, onde o autor publica",
+    "icone": "crystaldiskmark.png"
+  },
+  {
+    "id": "cpu-z",
+    "nome": "CPU-Z",
+    "descricao": "Veja os detalhes do processador, da placa-mãe e da memória.",
+    "aviso": "",
+    "licenca": "",
+    "link": "https://download.cpuid.com/cpu-z/cpu-z_3.02.1-en.exe",
+    "versao": "3.02.1 (5 MB)",
+    "origem": "site oficial da CPUID",
+    "icone": "cpu-z.png"
+  },
+  {
+    "id": "hwmonitor",
+    "nome": "HWMonitor",
+    "descricao": "Acompanhe temperaturas, voltagens e a velocidade das ventoinhas.",
+    "aviso": "",
+    "licenca": "",
+    "link": "https://download.cpuid.com/hwmonitor/hwmonitor_1.69.exe",
+    "versao": "1.69 (4 MB)",
+    "origem": "site oficial da CPUID",
+    "icone": "hwmonitor.png"
+  },
+  {
+    "id": "gpu-z",
+    "nome": "GPU-Z",
+    "descricao": "Veja os detalhes e a temperatura da sua placa de vídeo.",
+    "aviso": "",
+    "licenca": "",
+    "link": "https://github.com/zymodder/zy-auxV2/raw/main/GPU-Z.2.69.0.exe",
+    "versao": "2.69.0 (12 MB)",
+    "origem": "GitHub do ZY",
+    "icone": "gpu-z.png"
+  },
+  {
+    "id": "defraggler",
+    "nome": "Defraggler",
+    "descricao": "Desfragmente HDs comuns, arquivo por arquivo se quiser.",
+    "aviso": "Só para HD comum. Em SSD não ajuda e gasta o disco à toa.",
+    "licenca": "",
+    "link": "https://download.ccleaner.com/dfsetup222.exe",
+    "versao": "2.22 (7 MB)",
+    "origem": "site oficial da CCleaner",
+    "icone": "defraggler.png"
+  },
+  {
+    "id": "timerresolution",
+    "nome": "TimerResolution",
+    "descricao": "Ajuste o relógio interno do Windows para tentar reduzir o atraso nos jogos.",
+    "aviso": "O ganho varia de PC para PC e pode gastar mais bateria.",
+    "licenca": "",
+    "link": "https://github.com/zymodder/zy-auxV2/raw/main/TimerResolution.exe",
+    "versao": "1.2 (33 KB)",
+    "origem": "GitHub do ZY",
+    "icone": "timerresolution.png"
   }
 ]
