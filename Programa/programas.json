@@ -608,5 +608,14 @@
     "icone": "redetoons-c71276fa.png",
     "aba": "sites",
     "preco": "Adicionado pelo Zy"
+  },
+  {
+    "id": "hydra-launcher",
+    "nome": "Hydra Launcher",
+    "descricao": "Um launcher de jogos para PC que permite organizar, gerenciar e acessar sua biblioteca de jogos em um só lugar, com interface moderna e prática.",
+    "repositorio": "hydralauncher/hydra-installer",
+    "arquivo": "hydra-installer.exe",
+    "icone": "hydra-launcher-8c062418.png",
+    "preco": "Adicionado pelo Zy"
   }
 ]
