@@ -1,51 +1,43 @@
 <div align="center">
 
-<img src="arte/banner.svg" width="100%" alt="ZY HUB: tudo do seu PC num lugar só">
+<img src="arte/abertura.webp" width="100%" alt="Animação de abertura do ZY HUB">
 
 <br>
 
-<a href="https://github.com/zymodder/zy-hub/releases/latest/download/ZY-HUB-Instalador.exe"><img src="arte/baixar.svg" width="330" alt="Baixar o ZY HUB, grátis para Windows 10 e 11"></a>
+<a href="https://github.com/zymodder/zy-hub/releases/latest/download/ZY-HUB-Instalador.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="arte/baixar-escuro.svg"><img src="arte/baixar-claro.svg" width="320" alt="Baixar o ZY HUB, grátis para Windows 10 e 11"></picture></a>
 
 <br>
 
-<img src="https://img.shields.io/github/v/release/zymodder/zy-hub?label=vers%C3%A3o&style=for-the-badge&color=ff6fae&labelColor=54203f&cacheSeconds=3600" alt="Versão">
-<img src="https://img.shields.io/github/downloads/zymodder/zy-hub/total?label=downloads&style=for-the-badge&color=8a5be0&labelColor=54203f&cacheSeconds=3600" alt="Downloads">
-<img src="https://img.shields.io/badge/Windows-10%20e%2011-5b95ff?style=for-the-badge&labelColor=54203f" alt="Windows 10 e 11">
-<img src="https://img.shields.io/badge/feito%20em-Rust-ff8c5a?style=for-the-badge&labelColor=54203f" alt="Feito em Rust">
+<img src="https://img.shields.io/github/v/release/zymodder/zy-hub?label=vers%C3%A3o&style=flat-square&color=3d3d3d&labelColor=141414&cacheSeconds=3600" alt="Versão">
+<img src="https://img.shields.io/badge/Windows-10%20e%2011-3d3d3d?style=flat-square&labelColor=141414" alt="Windows 10 e 11">
+<img src="https://img.shields.io/badge/feito%20em-Rust-3d3d3d?style=flat-square&labelColor=141414" alt="Feito em Rust">
 
-**Programas, scripts, desempenho e xadrez. Tudo em português e num só lugar.**
+**Programas, scripts e desempenho. Tudo em português e num só lugar.**
 
-[Como é](#-como-é) · [O que tem](#-o-que-tem) · [Instalar](#-instalar) · [Atualizações](#-atualizações) · [Segurança](#-segurança) · [Dúvidas](#-dúvidas)
+[Como é](#como-é) · [O que tem](#o-que-tem) · [Instalar](#instalar) · [Atualizações](#atualizações) · [Segurança](#segurança) · [Dúvidas](#dúvidas)
 
 </div>
 
-## 🌸 Como é
+## Como é
 
 <div align="center">
-<img src="arte/passeio.webp" width="860" alt="Passeio pelo ZY HUB nos temas Anime Kawaii, Anime Dark, Aux, Rosa, Hacker e Azul">
+<img src="arte/passeio.webp" width="860" alt="Passeio pelo ZY HUB nos temas Preto, Azul, Vermelho, Hacker, Branco e Aux">
 </div>
 
 São nove temas, e você ainda pode colocar a sua própria foto de fundo em cada um.
 
-<table>
-<tr>
-<td width="50%"><img src="arte/tela1.png" alt="Início no tema Anime Kawaii"><p align="center"><sub>Anime Kawaii</sub></p></td>
-<td width="50%"><img src="arte/tela2.png" alt="Programas no tema Anime Dark"><p align="center"><sub>Anime Dark</sub></p></td>
-</tr>
-</table>
+## O que tem
 
-## ✨ O que tem
-
-| | | |
-|:-:|---|---|
-| 📦 | **Programas** | 47 programas escolhidos, com link direto do site ou do GitHub de quem fez |
-| 🧹 | **Scripts** | Limpar temporários, otimizar disco C, limpar atualizações antigas, reparar Windows, desativar telemetria, parar de compartilhar atualizações, debloat, debloat completo |
-| ⚡ | **Desempenho** | Plano de alto desempenho, desligar gravação de jogos, modo Jogo do Windows, menos efeitos visuais, desligar hibernação, programas de inicialização, além de serviços do Windows que você não usa |
-| ♞ | **ZY AUX** | Assistente de xadrez com o motor Stockfish 19: mostra as melhores jogadas com setas no tabuleiro |
-| 🎨 | **Do seu jeito** | Favoritos, usados recentemente, temas, foto de fundo e Lock-in |
+| | |
+|---|---|
+| **Programas** | 47 programas escolhidos, com link direto do site ou do GitHub de quem fez |
+| **Scripts** | Limpar temporários, otimizar disco C, limpar atualizações antigas, reparar Windows, desativar telemetria, parar de compartilhar atualizações, debloat, debloat completo |
+| **Desempenho** | Plano de alto desempenho, desligar gravação de jogos, modo Jogo do Windows, menos efeitos visuais, desligar hibernação, programas de inicialização, além de serviços do Windows que você não usa |
+| **Cheats & Mods** | ZY AUX, um assistente de análise de partidas com o motor Stockfish 19 |
+| **Do seu jeito** | Favoritos, usados recentemente, temas, foto de fundo e Lock-in |
 
 > [!IMPORTANT]
-> O ZY AUX é para estudar, analisar e jogar contra o computador. Em partidas online contra pessoas, sites como Chess.com e Lichess detectam e banem a conta.
+> O ZY AUX é para estudar e jogar contra o computador. Em partidas online contra pessoas, sites como Chess.com e Lichess detectam e banem a conta.
 
 <details>
 <summary><b>Ver os 47 programas</b></summary>
@@ -65,13 +57,13 @@ Os nomes e ícones são dos seus donos. O ZY HUB só leva você até o download 
 
 </details>
 
-## 💾 Instalar
+## Instalar
 
-<img align="right" src="arte/instalador.png" width="400" alt="Tela do instalador do ZY HUB">
+<img align="right" src="arte/instalador.png" width="360" alt="Tela do instalador do ZY HUB">
 
 1. Baixe o [**ZY-HUB-Instalador.exe**](https://github.com/zymodder/zy-hub/releases/latest/download/ZY-HUB-Instalador.exe).
-2. Abra e clique em **Instalar**.
-3. Pronto! Ele cria os atalhos e já pode abrir.
+2. Abra e, se quiser, clique em **Mudar pasta** para escolher onde ele fica.
+3. Clique em **Instalar**. Ele cria os atalhos e já pode abrir.
 
 Não precisa de administrador para instalar. Para tirar, use **Configurações → Aplicativos** do Windows, como em qualquer programa.
 
@@ -82,13 +74,13 @@ Prefere sem instalar? Baixe o [ZY-HUB-portatil.exe](https://github.com/zymodder/
 > [!NOTE]
 > **O Windows mostrou um aviso azul?** O ZY HUB ainda não tem um certificado pago, então o SmartScreen não conhece o programa. Se você baixou daqui, clique em **Mais informações → Executar assim mesmo**. Não desative o seu antivírus.
 
-## 🚀 Atualizações
+## Atualizações
 
 O ZY HUB avisa quando sai uma versão nova e mostra o que mudou. Você clica em **Atualizar agora** e ele faz o resto: baixa, confere, troca e abre de novo, com as suas configurações no lugar.
 
 Dá para procurar na hora em **Configurações → Procurar atualização**. Tudo que já saiu está em [Versões](https://github.com/zymodder/zy-hub/releases).
 
-## 🔒 Segurança
+## Segurança
 
 - **Pergunta antes.** Todo script explica o que faz e só roda depois que você confirma.
 - **Administrador só quando precisa.** Cada script que usa traz o selo **Admin**.
@@ -98,20 +90,18 @@ Dá para procurar na hora em **Configurações → Procurar atualização**. Tud
 
 O **Debloat completo** abre o [WinUtil](https://github.com/ChrisTitusTech/winutil), do Chris Titus, baixado do site dele na hora. Crie um ponto de restauração antes de usar.
 
-## 💬 Dúvidas
+## Dúvidas
 
 <details><summary><b>É grátis?</b></summary><br>O ZY HUB é. Alguns programas da lista são pagos ou têm versão de teste, e isso aparece escrito em cada um.</details>
 
-<details><summary><b>Por que o ZY AUX baixa 81 MB na primeira vez?</b></summary><br>É o motor de xadrez Stockfish, que vem do GitHub oficial dele. O ZY HUB confere se o arquivo é exatamente o original e só baixa uma vez.</details>
+<details><summary><b>Por que o ZY AUX baixa 81 MB na primeira vez?</b></summary><br>É o motor Stockfish, que vem do GitHub oficial dele. O ZY HUB confere se o arquivo é exatamente o original e só baixa uma vez.</details>
 
 <details><summary><b>Minhas configurações somem se eu atualizar ou desinstalar?</b></summary><br>Não. Temas, favoritos e fotos de fundo ficam guardados.</details>
 
-<details><summary><b>O código está aqui?</b></summary><br>Não. Este repositório tem o instalador, a lista de programas e as novidades que aparecem no ZY HUB.</details>
+<details><summary><b>O código está aqui?</b></summary><br>Não. Este repositório tem o instalador e a lista de programas do ZY HUB.</details>
 
-Achou um problema ou tem uma ideia? [Conte aqui](https://github.com/zymodder/zy-hub/issues/new/choose).
+<details><summary><b>Como mando uma ideia ou conto um problema?</b></summary><br>No ZY HUB, abra <b>Configurações → Sugestão</b>. Dá para mandar uma foto ou um vídeo junto, e só o criador vê. Se preferir, <a href="https://github.com/zymodder/zy-hub/issues/new/choose">conte por aqui</a>, onde todo mundo vê.</details>
 
-## 💖 Créditos
+## Créditos
 
-[Stockfish](https://stockfishchess.org) (GPL-3.0), [WinUtil](https://github.com/ChrisTitusTech/winutil) e as fontes [Inter](https://rsms.me/inter/) e [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (OFL). As garotas de anime são desenhos do próprio ZY HUB.
-
-<img src="arte/rodape.svg" width="100%" alt="Obrigado pela visita! Feito com carinho por Zy">
+[Stockfish](https://stockfishchess.org) (GPL-3.0), [WinUtil](https://github.com/ChrisTitusTech/winutil) e as fontes [Inter](https://rsms.me/inter/) e [Space Grotesk](https://github.com/floriankarsten/space-grotesk) (OFL).

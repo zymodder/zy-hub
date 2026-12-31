@@ -1,4 +1,4 @@
-name: 🐞 Algo deu errado
+name: Algo deu errado
 description: Conte o que aconteceu no ZY HUB
 labels: [bug]
 body:
@@ -8,7 +8,7 @@ body:
     validations: { required: true }
   - type: input
     id: versao
-    attributes: { label: Versão do ZY HUB, description: "Aparece em Configurações, no fim da tela", placeholder: "1.0.0" }
+    attributes: { label: Versão do ZY HUB, description: "Aparece em Configurações, no fim da tela", placeholder: "1.1.0" }
     validations: { required: true }
   - type: dropdown
     id: windows
