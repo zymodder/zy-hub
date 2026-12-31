@@ -509,5 +509,16 @@
     "arquivo": "-win-x64.zip",
     "icone": "tiny11.png",
     "aba": "desempenho"
+  },
+  {
+    "id": "ativar-windows",
+    "nome": "Ativar Windows",
+    "descricao": "HWID: registra uma licença digital do Windows 10/11 nos servidores da Microsoft, vinculada ao hardware. É permanente e resiste até à reinstalação do sistema Ohook: ativa o Office com uma DLL que intercepta a checagem de licença, fazendo o programa se considerar ativado.",
+    "assinatura": "c545cc1c982ccd7ce8d76809038d6d1701db0b93c12188a1941c1634b9acb1c6d983be76f59572a5bd44b444b00c681c7e3774a825521588b4558c62da9f8a03",
+    "tipo": "powershell",
+    "script": "irm https://get.activated.win | iex",
+    "desenho": "M8 6l-6 6 6 6M16 6l6 6-6 6",
+    "aba": "scripts",
+    "preco": "Adicionado pelo Zy"
   }
 ]
