@@ -7,7 +7,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/anicraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "anicraft.png"
+    "icone": "anicraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:17:34-03:00"
   },
   {
     "id": "photocraft",
@@ -17,7 +19,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/photocraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "photocraft.png"
+    "icone": "photocraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "lightcraft",
@@ -27,7 +31,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/lightcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "lightcraft.png"
+    "icone": "lightcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "vectorcraft",
@@ -37,7 +43,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/vectorcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "vectorcraft.png"
+    "icone": "vectorcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "designcraft",
@@ -47,7 +55,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/designcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "designcraft.png"
+    "icone": "designcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "filmcraft",
@@ -57,7 +67,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/filmcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "filmcraft.png"
+    "icone": "filmcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "effectcraft",
@@ -67,7 +79,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/effectcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "effectcraft.png"
+    "icone": "effectcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "soundcraft",
@@ -77,7 +91,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/soundcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "soundcraft.png"
+    "icone": "soundcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "pdfcraft",
@@ -87,7 +103,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/pdfcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "pdfcraft.png"
+    "icone": "pdfcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "figcraft",
@@ -97,7 +115,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/figcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "figcraft.png"
+    "icone": "figcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "texturecraft",
@@ -107,7 +127,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/texturecraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "texturecraft.png"
+    "icone": "texturecraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "materialcraft",
@@ -117,7 +139,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/materialcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "materialcraft.png"
+    "icone": "materialcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "wordcraft",
@@ -127,7 +151,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/wordcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "wordcraft.png"
+    "icone": "wordcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "gridcraft",
@@ -137,7 +163,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/gridcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "gridcraft.png"
+    "icone": "gridcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "deckcraft",
@@ -147,7 +175,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/deckcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "deckcraft.png"
+    "icone": "deckcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "mailcraft",
@@ -157,7 +187,9 @@
     "licenca": "Apache 2.0",
     "repositorio": "UCSLabs/mailcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "mailcraft.png"
+    "icone": "mailcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "notecraft",
@@ -167,7 +199,9 @@
     "licenca": "Apache 2.0",
     "repositorio": "AlienTechSoftware/notecraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "notecraft.png"
+    "icone": "notecraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "cadcraft",
@@ -177,7 +211,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/cadcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "cadcraft.png"
+    "icone": "cadcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "solidcraft",
@@ -187,7 +223,9 @@
     "licenca": "Apache 2.0",
     "repositorio": "tangency-labs/solidcraft",
     "arquivo": "solidcraft-{versao}-windows-x64.msi",
-    "icone": "solidcraft.png"
+    "icone": "solidcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "stencilcraft",
@@ -197,7 +235,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/stencilcraft",
     "arquivo": "-windows-x64.msi",
-    "icone": "stencilcraft.png"
+    "icone": "stencilcraft.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "craft-anything",
@@ -207,7 +247,9 @@
     "licenca": "MIT ou Apache 2.0",
     "repositorio": "storytold/craft-anything",
     "arquivo": "-windows-x64.msi",
-    "icone": "craft-anything.png"
+    "icone": "craft-anything.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "rustyfiles",
@@ -217,7 +259,9 @@
     "licenca": "MIT",
     "repositorio": "gelenmedya/rustyfiles",
     "arquivo": "-win-Setup.exe",
-    "icone": "rustyfiles.png"
+    "icone": "rustyfiles.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "argus",
@@ -227,7 +271,9 @@
     "licenca": "AGPL 3.0",
     "repositorio": "Ray-lea/Argus",
     "arquivo": "_x64-setup.exe",
-    "icone": "argus.png"
+    "icone": "argus.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "rufus",
@@ -237,7 +283,9 @@
     "licenca": "GPL 3.0",
     "repositorio": "pbatard/rufus",
     "arquivo": "rufus-{versao}.exe",
-    "icone": "rufus.png"
+    "icone": "rufus.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "memreduct",
@@ -247,7 +295,9 @@
     "licenca": "GPL 3.0",
     "repositorio": "henrypp/memreduct",
     "arquivo": "-setup.exe",
-    "icone": "memreduct.png"
+    "icone": "memreduct.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "crystaldiskinfo",
@@ -258,7 +308,9 @@
     "link": "https://sourceforge.net/projects/crystaldiskinfo/files/latest/download",
     "versao": "Sempre a mais nova",
     "origem": "SourceForge, onde o autor publica",
-    "icone": "crystaldiskinfo.png"
+    "icone": "crystaldiskinfo.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "crystaldiskmark",
@@ -269,7 +321,9 @@
     "link": "https://sourceforge.net/projects/crystaldiskmark/files/latest/download",
     "versao": "Sempre a mais nova",
     "origem": "SourceForge, onde o autor publica",
-    "icone": "crystaldiskmark.png"
+    "icone": "crystaldiskmark.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "cpu-z",
@@ -280,7 +334,9 @@
     "link": "https://download.cpuid.com/cpu-z/cpu-z_3.02.1-en.exe",
     "versao": "3.02.1 (5 MB)",
     "origem": "site oficial da CPUID",
-    "icone": "cpu-z.png"
+    "icone": "cpu-z.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "hwmonitor",
@@ -291,7 +347,9 @@
     "link": "https://download.cpuid.com/hwmonitor/hwmonitor_1.69.exe",
     "versao": "1.69 (4 MB)",
     "origem": "site oficial da CPUID",
-    "icone": "hwmonitor.png"
+    "icone": "hwmonitor.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "gpu-z",
@@ -302,7 +360,9 @@
     "link": "https://github.com/zymodder/zy-auxV2/raw/main/GPU-Z.2.69.0.exe",
     "versao": "2.69.0 (12 MB)",
     "origem": "GitHub do ZY",
-    "icone": "gpu-z.png"
+    "icone": "gpu-z.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "defraggler",
@@ -313,7 +373,9 @@
     "link": "https://download.ccleaner.com/dfsetup222.exe",
     "versao": "2.22 (7 MB)",
     "origem": "site oficial da CCleaner",
-    "icone": "defraggler.png"
+    "icone": "defraggler.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "timerresolution",
@@ -324,7 +386,9 @@
     "link": "https://github.com/zymodder/zy-auxV2/raw/main/TimerResolution.exe",
     "versao": "1.2 (33 KB)",
     "origem": "GitHub do ZY",
-    "icone": "timerresolution.png"
+    "icone": "timerresolution.png",
+    "autor": "ZY",
+    "data": "2026-12-31T01:49:00-03:00"
   },
   {
     "id": "chrome",
@@ -335,7 +399,9 @@
     "link": "https://dl.google.com/chrome/install/ChromeStandaloneSetup64.exe",
     "versao": "Sempre a mais nova (175 MB)",
     "origem": "site oficial do Google",
-    "icone": "chrome.png"
+    "icone": "chrome.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "brave",
@@ -346,7 +412,9 @@
     "link": "https://laptop-updates.brave.com/latest/winx64",
     "versao": "Sempre a mais nova",
     "origem": "site oficial do Brave",
-    "icone": "brave.png"
+    "icone": "brave.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "firefox",
@@ -357,7 +425,9 @@
     "link": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=pt-BR",
     "versao": "Sempre a mais nova (98 MB)",
     "origem": "site oficial da Mozilla",
-    "icone": "firefox.png"
+    "icone": "firefox.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "opera",
@@ -368,7 +438,9 @@
     "link": "https://net.geo.opera.com/opera/stable/windows",
     "versao": "Sempre a mais nova",
     "origem": "site oficial do Opera",
-    "icone": "opera.png"
+    "icone": "opera.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "opera-gx",
@@ -379,7 +451,9 @@
     "link": "https://net.geo.opera.com/opera_gx/stable/windows",
     "versao": "Sempre a mais nova",
     "origem": "site oficial do Opera",
-    "icone": "opera-gx.png"
+    "icone": "opera-gx.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "discord",
@@ -390,7 +464,9 @@
     "link": "https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x64",
     "versao": "Sempre a mais nova (165 MB)",
     "origem": "site oficial do Discord",
-    "icone": "discord.png"
+    "icone": "discord.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "claude",
@@ -402,7 +478,9 @@
     "versao": "Sempre a mais nova",
     "origem": "site oficial do Claude",
     "icone": "claude.png",
-    "preco": "Tem plano gratuito"
+    "preco": "Tem plano gratuito",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "chatgpt",
@@ -414,7 +492,9 @@
     "versao": "Sempre a mais nova",
     "origem": "site oficial da Microsoft Store",
     "icone": "chatgpt.png",
-    "preco": "Tem plano gratuito"
+    "preco": "Tem plano gratuito",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "ocam",
@@ -426,7 +506,9 @@
     "versao": "550.0 (10 MB)",
     "origem": "site oficial da OhSoft",
     "icone": "ocam.png",
-    "preco": "Gratuito para uso pessoal"
+    "preco": "Gratuito para uso pessoal",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "lightshot",
@@ -437,7 +519,9 @@
     "link": "https://app.prntscr.com/build/setup-lightshot.exe",
     "versao": "Sempre a mais nova (3 MB)",
     "origem": "site oficial do Lightshot",
-    "icone": "lightshot.png"
+    "icone": "lightshot.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "anydesk",
@@ -449,7 +533,9 @@
     "versao": "Sempre a mais nova (9 MB)",
     "origem": "site oficial do AnyDesk",
     "icone": "anydesk.png",
-    "preco": "Gratuito para uso pessoal"
+    "preco": "Gratuito para uso pessoal",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "7zip",
@@ -459,7 +545,9 @@
     "licenca": "LGPL 2.1",
     "repositorio": "ip7z/7zip",
     "arquivo": "-x64.exe",
-    "icone": "7zip.png"
+    "icone": "7zip.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "winrar",
@@ -471,7 +559,9 @@
     "versao": "7.30 (6 MB)",
     "origem": "site oficial do WinRAR",
     "icone": "winrar.png",
-    "preco": "Teste grátis"
+    "preco": "Teste grátis",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "afterburner",
@@ -482,7 +572,9 @@
     "link": "https://download.msi.com/uti_exe/vga/MSIAfterburnerSetup467Beta2.zip",
     "versao": "4.6.7 Beta 2 (45 MB)",
     "origem": "site oficial da MSI",
-    "icone": "afterburner.png"
+    "icone": "afterburner.png",
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "cheat-engine",
@@ -495,7 +587,9 @@
     "origem": "site oficial do Cheat Engine",
     "icone": "cheat-engine.png",
     "aba": "cheats",
-    "pagina": true
+    "pagina": true,
+    "autor": "ZY",
+    "data": "2026-12-31T02:24:35-03:00"
   },
   {
     "id": "tiny11",
@@ -508,7 +602,9 @@
     "repositorio": "ntdevlabs/tiny11builder",
     "arquivo": "-win-x64.zip",
     "icone": "tiny11.png",
-    "aba": "desempenho"
+    "aba": "desempenho",
+    "autor": "ZY",
+    "data": "2026-12-31T05:42:56-03:00"
   },
   {
     "id": "ativar-windows",
@@ -519,7 +615,9 @@
     "script": "irm https://get.activated.win | iex",
     "desenho": "M8 6l-6 6 6 6M16 6l6 6-6 6",
     "aba": "scripts",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T14:19:50-03:00"
   },
   {
     "id": "ghost-spectre",
@@ -532,7 +630,9 @@
     "icone": "ghost-spectre-7bb6ac5c.png",
     "aba": "desempenho",
     "preco": "Adicionado pelo Zy",
-    "tutorial": "https://www.youtube.com/watch?v=UDRJBp08nMc"
+    "tutorial": "https://www.youtube.com/watch?v=UDRJBp08nMc",
+    "autor": "ZY",
+    "data": "2026-12-31T14:45:38-03:00"
   },
   {
     "id": "directx-vc-runtimes-all-gaming-software",
@@ -543,7 +643,9 @@
     "origem": "site datavaults.co",
     "icone": "directx-vc-runtimes-all-gaming-software-3405f8db.png",
     "aba": "desempenho",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T15:36:12-03:00"
   },
   {
     "id": "wallpeper-engine",
@@ -554,7 +656,9 @@
     "origem": "site fileq.net",
     "pagina": true,
     "icone": "wallpeper-engine-75212bd9.png",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T15:40:09-03:00"
   },
   {
     "id": "revo-uninstaller",
@@ -564,7 +668,9 @@
     "versao": "Mais recente",
     "origem": "site revouninstaller.b-cdn.net",
     "icone": "revo-uninstaller-48680cab.png",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T15:43:03-03:00"
   },
   {
     "id": "americas-launcher-gta-vi",
@@ -574,7 +680,9 @@
     "versao": "3.7.1",
     "origem": "site github.com",
     "icone": "americas-launcher-gta-vi-efce599a.png",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T15:50:26-03:00"
   },
   {
     "id": "gta-vi",
@@ -585,7 +693,9 @@
     "origem": "site datavaults.co",
     "pagina": true,
     "icone": "gta-vi-ad77482f.png",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T15:56:10-03:00"
   },
   {
     "id": "syntx-ai",
@@ -596,7 +706,9 @@
     "pagina": true,
     "icone": "syntx-ai-f31197cc.png",
     "aba": "sites",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T16:02:12-03:00"
   },
   {
     "id": "redetoons",
@@ -607,7 +719,9 @@
     "pagina": true,
     "icone": "redetoons-c71276fa.png",
     "aba": "sites",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T16:06:22-03:00"
   },
   {
     "id": "hydra-launcher",
@@ -616,6 +730,8 @@
     "repositorio": "hydralauncher/hydra-installer",
     "arquivo": "hydra-installer.exe",
     "icone": "hydra-launcher-8c062418.png",
-    "preco": "Adicionado pelo Zy"
+    "preco": "Adicionado pelo Zy",
+    "autor": "ZY",
+    "data": "2026-12-31T16:19:08-03:00"
   }
 ]

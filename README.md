@@ -82,6 +82,7 @@ Na primeira vez, você cria uma conta com nome, foto e senha. Ela vale no ZY HUB
 - **Administrador só quando precisa.** Cada script que usa traz o selo **Admin**.
 - **Dá para voltar atrás.** Os ajustes que têm **Desfazer** voltam ao que o seu PC tinha antes.
 - **Atualização assinada.** O ZY HUB recusa qualquer arquivo que não tenha a assinatura de quem faz o programa.
+- **Você sabe quem publicou.** Cada item da biblioteca e cada novidade mostra quem da equipe publicou e quando.
 - **Nada escondido.** O que foi feito fica anotado em `%APPDATA%\ZYHUB\log.txt`.
 
 O **Debloat completo** abre o [WinUtil](https://github.com/ChrisTitusTech/winutil), do Chris Titus, baixado do site dele na hora. Crie um ponto de restauração antes de usar.
