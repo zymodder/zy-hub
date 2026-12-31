@@ -34,7 +34,7 @@ São nove temas, e você ainda pode colocar a sua própria foto de fundo em cada
 |---|---|
 | **Programas** | 47 programas escolhidos, com link direto do site ou do GitHub de quem fez |
 | **Scripts** | Limpar temporários, otimizar disco C, limpar atualizações antigas, reparar Windows, desativar telemetria, parar de compartilhar atualizações, debloat, debloat completo |
-| **Desempenho** | Plano de alto desempenho, desligar gravação de jogos, modo Jogo do Windows, menos efeitos visuais, desligar hibernação, programas de inicialização, além de serviços do Windows que você não usa |
+| **Desempenho** | Plano de alto desempenho, desligar gravação de jogos, modo Jogo do Windows, menos efeitos visuais, desligar hibernação, programas de inicialização, serviços do Windows que você não usa e o tiny11, que monta um Windows 11 mais leve |
 | **Cheats & Mods** | ZY AUX, um assistente de análise de partidas com o motor Stockfish 19 |
 | **Do seu jeito** | Favoritos, usados recentemente, temas, foto de fundo e Lock-in |
 

@@ -496,5 +496,18 @@
     "icone": "cheat-engine.png",
     "aba": "cheats",
     "pagina": true
+  },
+  {
+    "id": "tiny11",
+    "nome": "Windows 11 leve (tiny11)",
+    "descricao": "Monta um Windows 11 mais leve a partir da ISO oficial da Microsoft, sem os apps que você não usa.",
+    "destaque": "ATENÇÃO: WINDOWS MODIFICADO PARA FICAR MAIS LEVE",
+    "aviso": "O programa é em inglês. Extraia o ZIP inteiro e abra o Tiny11Builder.exe. Escolha a opção Tiny11, que mantém o antivírus e as atualizações. Não use a Tiny11 Core no PC do dia a dia: ela tira os dois.",
+    "confirma": "Você vai baixar um programa que monta um Windows 11 modificado. Trocar o Windows pode apagar tudo do disco: salve os seus arquivos antes. A licença do Windows não vem junto.",
+    "licenca": "",
+    "repositorio": "ntdevlabs/tiny11builder",
+    "arquivo": "-win-x64.zip",
+    "icone": "tiny11.png",
+    "aba": "desempenho"
   }
 ]
