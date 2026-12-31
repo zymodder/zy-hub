@@ -8,8 +8,8 @@
 
 <br>
 
-<img src="https://img.shields.io/github/v/release/zymodder/zy-hub?label=vers%C3%A3o&style=for-the-badge&color=ff6fae&labelColor=54203f" alt="Versão">
-<img src="https://img.shields.io/github/downloads/zymodder/zy-hub/total?label=downloads&style=for-the-badge&color=8a5be0&labelColor=54203f" alt="Downloads">
+<img src="https://img.shields.io/github/v/release/zymodder/zy-hub?label=vers%C3%A3o&style=for-the-badge&color=ff6fae&labelColor=54203f&cacheSeconds=3600" alt="Versão">
+<img src="https://img.shields.io/github/downloads/zymodder/zy-hub/total?label=downloads&style=for-the-badge&color=8a5be0&labelColor=54203f&cacheSeconds=3600" alt="Downloads">
 <img src="https://img.shields.io/badge/Windows-10%20e%2011-5b95ff?style=for-the-badge&labelColor=54203f" alt="Windows 10 e 11">
 <img src="https://img.shields.io/badge/feito%20em-Rust-ff8c5a?style=for-the-badge&labelColor=54203f" alt="Feito em Rust">
 
@@ -22,7 +22,7 @@
 ## 🌸 Como é
 
 <div align="center">
-<img src="arte/passeio.gif" width="860" alt="Passeio pelo ZY HUB nos temas Anime Kawaii, Anime Dark, Aux, Rosa, Hacker e Azul">
+<img src="arte/passeio.webp" width="860" alt="Passeio pelo ZY HUB nos temas Anime Kawaii, Anime Dark, Aux, Rosa, Hacker e Azul">
 </div>
 
 São nove temas, e você ainda pode colocar a sua própria foto de fundo em cada um.
