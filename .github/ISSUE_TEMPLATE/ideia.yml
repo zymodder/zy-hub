@@ -1,0 +1,8 @@
+name: 💡 Tenho uma ideia
+description: Sugira um programa, script, tema ou melhoria
+labels: [enhancement]
+body:
+  - type: textarea
+    id: ideia
+    attributes: { label: Qual é a ideia?, placeholder: "Seria legal se o ZY HUB..." }
+    validations: { required: true }

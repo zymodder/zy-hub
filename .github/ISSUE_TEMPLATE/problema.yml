@@ -1,0 +1,17 @@
+name: 🐞 Algo deu errado
+description: Conte o que aconteceu no ZY HUB
+labels: [bug]
+body:
+  - type: textarea
+    id: aconteceu
+    attributes: { label: O que aconteceu?, placeholder: "Cliquei em... e apareceu..." }
+    validations: { required: true }
+  - type: input
+    id: versao
+    attributes: { label: Versão do ZY HUB, description: "Aparece em Configurações, no fim da tela", placeholder: "1.0.0" }
+    validations: { required: true }
+  - type: dropdown
+    id: windows
+    attributes: { label: Seu Windows, options: [Windows 11, Windows 10] }
+  - type: markdown
+    attributes: { value: "Pode colar um print. Não coloque senhas nem dados pessoais: esta página é pública." }
