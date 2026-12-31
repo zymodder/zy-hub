@@ -597,5 +597,16 @@
     "icone": "syntx-ai-f31197cc.png",
     "aba": "sites",
     "preco": "Adicionado pelo Zy"
+  },
+  {
+    "id": "redetoons",
+    "nome": "RedeToons",
+    "descricao": "Uma alternativa à Netflix, reunindo filmes, séries e animes em um só lugar. Uma plataforma de entretenimento para assistir aos seus conteúdos favoritos de forma prática e acessível e gratuita.",
+    "link": "https://www.redetoons.eu/br",
+    "origem": "site redetoons.eu",
+    "pagina": true,
+    "icone": "redetoons-c71276fa.png",
+    "aba": "sites",
+    "preco": "Adicionado pelo Zy"
   }
 ]
