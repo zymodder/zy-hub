@@ -16,7 +16,7 @@
 
 O ZY HUB e o ZY AUX são feitos em **Rust**, uma das linguagens de programação mais leves e rápidas do mundo.
 
-[Como é](#como-é) · [O que tem](#o-que-tem) · [Instalar](#instalar) · [Atualizações](#atualizações) · [Segurança](#segurança) · [Dúvidas](#dúvidas)
+[Como é](#como-é) · [O que tem](#o-que-tem) · [Instalar](#instalar) · [Atualizações](#atualizações) · [Sua conta](#sua-conta) · [Segurança](#segurança) · [Dúvidas](#dúvidas)
 
 </div>
 
@@ -36,7 +36,8 @@ São nove temas, e você ainda pode colocar a sua própria foto de fundo em cada
 | **Scripts** | Limpar temporários, otimizar disco C, limpar atualizações antigas, reparar Windows, desativar telemetria, parar de compartilhar atualizações, debloat, debloat completo |
 | **Desempenho** | Plano de alto desempenho, desligar gravação de jogos, modo Jogo do Windows, menos efeitos visuais, desligar hibernação, programas de inicialização, serviços do Windows que você não usa e o tiny11, que monta um Windows 11 mais leve |
 | **Cheats & Mods** | ZY AUX, um assistente de análise de partidas com o motor Stockfish 19 |
-| **Do seu jeito** | Favoritos, usados recentemente, temas, foto de fundo e Lock-in |
+| **Sites** | Sites úteis, que abrem no seu navegador |
+| **Do seu jeito** | Conta com a sua foto, que vale também no ZY AUX.  Favoritos, usados recentemente, temas, foto de fundo e Lock-in |
 
 > [!IMPORTANT]
 > O ZY AUX é para estudar e jogar contra o computador. Em partidas online contra pessoas, sites como Chess.com e Lichess detectam e banem a conta.
@@ -80,7 +81,16 @@ Prefere sem instalar? Baixe o [ZY-HUB-portatil.exe](https://github.com/zymodder/
 
 O ZY HUB avisa quando sai uma versão nova e mostra o que mudou. Você clica em **Atualizar agora** e ele faz o resto: baixa, confere, troca e abre de novo, com as suas configurações no lugar.
 
-Dá para procurar na hora em **Configurações → Procurar atualização**. Tudo que já saiu está em [Versões](https://github.com/zymodder/zy-hub/releases).
+Dá para procurar na hora em **Configurações → Procurar atualização**. Se um programa novo não apareceu, use **Configurações → Atualizar biblioteca**. Tudo que já saiu está em [Versões](https://github.com/zymodder/zy-hub/releases).
+
+## Sua conta
+
+Na primeira vez, você cria uma conta com nome, foto e senha. Ela vale no ZY HUB e no ZY AUX. Depois é só clicar em **Entrar** no seu perfil, sem digitar a senha.
+
+- **O que fica no servidor:** o nome, a foto, as datas de criação e da última entrada e um código embaralhado da senha. Contra abuso, o seu endereço de internet também fica embaralhado por até um dia.
+- **A senha nunca é enviada nem guardada.** Se você esquecer, não dá para recuperar.
+- **Quem vê:** só o criador do ZY HUB vê o nome, a foto e as datas. Use a foto que quiser, não precisa ser do seu rosto.
+- **Sair:** em **Configurações → Sair da conta**, o perfil é apagado do seu PC.
 
 ## Segurança
 
@@ -98,7 +108,7 @@ O **Debloat completo** abre o [WinUtil](https://github.com/ChrisTitusTech/winuti
 
 <details><summary><b>Por que o ZY AUX baixa 81 MB na primeira vez?</b></summary><br>É o motor Stockfish, que vem do GitHub oficial dele. O ZY HUB confere se o arquivo é exatamente o original e só baixa uma vez.</details>
 
-<details><summary><b>Minhas configurações somem se eu atualizar ou desinstalar?</b></summary><br>Não. Temas, favoritos e fotos de fundo ficam guardados.</details>
+<details><summary><b>Minhas configurações somem se eu atualizar ou desinstalar?</b></summary><br>Não. Temas, favoritos, fotos de fundo e a sua conta ficam guardados.</details>
 
 <details><summary><b>O código está aqui?</b></summary><br>Não. Este repositório tem o instalador e a lista de programas do ZY HUB.</details>
 
