@@ -555,5 +555,15 @@
     "pagina": true,
     "icone": "wallpeper-engine-75212bd9.png",
     "preco": "Adicionado pelo Zy"
+  },
+  {
+    "id": "revo-uninstaller",
+    "nome": "Revo Uninstaller",
+    "descricao": "Remova programas completamente do Windows, eliminando arquivos residuais e sobras de instalações antigas. Oferece ferramentas para limpeza, desinstalação forçada e otimização do sistema.",
+    "link": "https://revouninstaller.b-cdn.net/ruf275/revosetup.exe",
+    "versao": "Mais recente",
+    "origem": "site revouninstaller.b-cdn.net",
+    "icone": "revo-uninstaller-48680cab.png",
+    "preco": "Adicionado pelo Zy"
   }
 ]
