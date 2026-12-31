@@ -586,5 +586,16 @@
     "pagina": true,
     "icone": "gta-vi-ad77482f.png",
     "preco": "Adicionado pelo Zy"
+  },
+  {
+    "id": "syntx-ai",
+    "nome": "SYNTX.AI",
+    "descricao": "Uma plataforma completa de inteligência artificial que reúne mais de 100 ferramentas para criar imagens, vídeos, áudios e textos. Permite acessar diversos modelos de IA em um só lugar, sendo uma das melhores opções para geração de fotos e vídeos com IA, com acesso gratuito.",
+    "link": "https://syntx.ai/pt-BR",
+    "origem": "site syntx.ai",
+    "pagina": true,
+    "icone": "syntx-ai-f31197cc.png",
+    "aba": "sites",
+    "preco": "Adicionado pelo Zy"
   }
 ]
