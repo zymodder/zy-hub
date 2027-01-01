@@ -771,16 +771,15 @@
     "id": "curseforge",
     "nome": "CurseForge",
     "descricao": "Instale e atualize mods de Minecraft, The Sims 4, World of Warcraft e outros jogos.",
-    "aviso": "",
     "licenca": "",
-    "link": "https://www.curseforge.com/download/app",
-    "versao": "Sempre a mais nova",
-    "origem": "site oficial do CurseForge",
-    "aba": "cheats",
+    "autor": "ZY",
+    "data": "2027-01-01T06:28:58-03:00",
+    "link": "https://download.overwolf.com/install/Download?Name=CurseForge&ExtensionId=cfiahnpaolfnlgaihhmobmnjdafknjnjdpdabpcm",
+    "versao": "Mais recente",
+    "origem": "site download.overwolf.com",
     "pagina": true,
     "icone": "curseforge.png",
-    "autor": "ZY",
-    "data": "2027-01-01T02:06:10-03:00"
+    "aba": "cheats"
   },
   {
     "id": "reshade",
