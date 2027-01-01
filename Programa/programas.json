@@ -469,6 +469,57 @@
     "data": "2026-12-31T02:24:35-03:00"
   },
   {
+    "id": "steam",
+    "nome": "Steam",
+    "descricao": "Compre, baixe e jogue os seus jogos de PC, com amigos, conquistas e jogos grátis.",
+    "aviso": "",
+    "licenca": "",
+    "link": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+    "versao": "Sempre a mais nova (2 MB)",
+    "origem": "site oficial da Steam",
+    "icone": "steam.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
+    "id": "epic-games",
+    "nome": "Epic Games",
+    "descricao": "Loja do Fortnite e de outros jogos de PC, com jogo grátis toda semana.",
+    "aviso": "",
+    "licenca": "",
+    "link": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
+    "versao": "Sempre a mais nova (252 MB)",
+    "origem": "site oficial da Epic Games",
+    "icone": "epic-games.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
+    "id": "spotify",
+    "nome": "Spotify",
+    "descricao": "Ouça músicas e podcasts e monte as suas playlists.",
+    "aviso": "Abra o instalador sem usar Executar como administrador: o Spotify não aceita.",
+    "licenca": "",
+    "link": "https://download.scdn.co/SpotifySetup.exe",
+    "versao": "Sempre a mais nova (1 MB)",
+    "origem": "site oficial do Spotify",
+    "icone": "spotify.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
+    "id": "obs-studio",
+    "nome": "OBS Studio",
+    "descricao": "Grave a tela e faça lives com várias cenas, webcam e som. Gratuito e sem marca d’água.",
+    "aviso": "",
+    "licenca": "GPL 2.0",
+    "repositorio": "obsproject/obs-studio",
+    "arquivo": "-Windows-x64-Installer.exe",
+    "icone": "obs-studio.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
     "id": "claude",
     "nome": "Claude",
     "descricao": "A IA da Anthropic no seu PC: converse, escreva, estude e programe.",
@@ -577,6 +628,20 @@
     "data": "2026-12-31T02:24:35-03:00"
   },
   {
+    "id": "ddu",
+    "nome": "DDU",
+    "descricao": "Remove por completo o driver da placa de vídeo NVIDIA, AMD ou Intel, para instalar outro do zero.",
+    "aviso": "Baixe o driver novo antes de usar. Depois de remover, a tela pode ficar com a resolução baixa até instalar o driver. O ideal é usar em Modo de Segurança e sem internet.",
+    "licenca": "",
+    "link": "https://www.wagnardsoft.com/display-driver-uninstaller-ddu",
+    "versao": "Sempre a mais nova",
+    "origem": "site oficial do DDU",
+    "pagina": true,
+    "icone": "ddu.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
     "id": "cheat-engine",
     "nome": "Cheat Engine",
     "descricao": "Mude vida, dinheiro e munição nos seus jogos offline e crie os seus próprios trainers.",
@@ -590,6 +655,36 @@
     "pagina": true,
     "autor": "ZY",
     "data": "2026-12-31T02:24:35-03:00"
+  },
+  {
+    "id": "curseforge",
+    "nome": "CurseForge",
+    "descricao": "Instale e atualize mods de Minecraft, The Sims 4, World of Warcraft e outros jogos.",
+    "aviso": "",
+    "licenca": "",
+    "link": "https://www.curseforge.com/download/app",
+    "versao": "Sempre a mais nova",
+    "origem": "site oficial do CurseForge",
+    "aba": "cheats",
+    "pagina": true,
+    "icone": "curseforge.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
+    "id": "reshade",
+    "nome": "ReShade",
+    "descricao": "Melhore o visual dos seus jogos com filtros de cor, nitidez, luz e sombra.",
+    "aviso": "Pode diminuir o FPS. Em jogo online, veja antes se ele permite: alguns bloqueiam ou punem.",
+    "licenca": "BSD 3-Clause",
+    "link": "https://reshade.me/",
+    "versao": "Sempre a mais nova",
+    "origem": "site oficial do ReShade",
+    "aba": "cheats",
+    "pagina": true,
+    "icone": "reshade.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
   },
   {
     "id": "tiny11",
@@ -648,19 +743,6 @@
     "data": "2026-12-31T15:36:12-03:00"
   },
   {
-    "id": "wallpeper-engine",
-    "nome": "Wallpeper Engine",
-    "descricao": "Personalize sua área de trabalho com papéis de parede animados, interativos e dinâmicos, deixando seu PC mais bonito e personalizado. Senha: 123",
-    "link": "https://fileq.net/54giwvqb1a3m.html",
-    "versao": "Mais recente",
-    "origem": "site fileq.net",
-    "pagina": true,
-    "icone": "wallpeper-engine-75212bd9.png",
-    "preco": "Adicionado pelo Zy",
-    "autor": "ZY",
-    "data": "2026-12-31T15:40:09-03:00"
-  },
-  {
     "id": "revo-uninstaller",
     "nome": "Revo Uninstaller",
     "descricao": "Remova programas completamente do Windows, eliminando arquivos residuais e sobras de instalações antigas. Oferece ferramentas para limpeza, desinstalação forçada e otimização do sistema.",
@@ -711,17 +793,32 @@
     "data": "2026-12-31T16:02:12-03:00"
   },
   {
-    "id": "redetoons",
-    "nome": "RedeToons",
-    "descricao": "Uma alternativa à Netflix, reunindo filmes, séries e animes em um só lugar. Uma plataforma de entretenimento para assistir aos seus conteúdos favoritos de forma prática e acessível e gratuita.",
-    "link": "https://www.redetoons.eu/br",
-    "origem": "site redetoons.eu",
-    "pagina": true,
-    "icone": "redetoons-c71276fa.png",
+    "id": "virustotal",
+    "nome": "VirusTotal",
+    "descricao": "Confira se um arquivo ou link tem vírus, com dezenas de antivírus de uma vez, antes de abrir.",
+    "aviso": "Não envie arquivos pessoais: o que você manda pode ser visto por empresas de segurança.",
+    "licenca": "",
+    "link": "https://www.virustotal.com/gui/home/upload",
+    "origem": "site virustotal.com",
     "aba": "sites",
-    "preco": "Adicionado pelo Zy",
+    "pagina": true,
+    "icone": "virustotal.png",
     "autor": "ZY",
-    "data": "2026-12-31T16:06:22-03:00"
+    "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
+    "id": "speedtest",
+    "nome": "Speedtest",
+    "descricao": "Teste a velocidade da sua internet: download, upload e ping.",
+    "aviso": "",
+    "licenca": "",
+    "link": "https://www.speedtest.net/pt",
+    "origem": "site speedtest.net",
+    "aba": "sites",
+    "pagina": true,
+    "icone": "speedtest.png",
+    "autor": "ZY",
+    "data": "2027-01-01T02:06:10-03:00"
   },
   {
     "id": "hydra-launcher",
