@@ -890,5 +890,25 @@
     "icone": "speedtest.png",
     "autor": "ZY",
     "data": "2027-01-01T02:06:10-03:00"
+  },
+  {
+    "id": "soundpad",
+    "nome": "Soundpad",
+    "descricao": "Reproduza sons, efeitos sonoros e músicas diretamente pelo microfone durante chamadas, jogos e conversas, tornando suas interações mais divertidas e personalizadas.",
+    "link": "https://zy-hub.zymodded.workers.dev/baixar/528c9248fa4906977d1f55a94e02c2d9",
+    "versao": "Mais recente",
+    "origem": "servidor do ZY HUB",
+    "servidor": {
+      "codigo": "528c9248fa4906977d1f55a94e02c2d9",
+      "nome": "Soundpad ZY HUB.zip",
+      "tamanho": 46745196,
+      "sha256": "49aa8a983c3ceec5f7106de54a2a988727b2319196c78087c79cfca8736ff7a0"
+    },
+    "icone": "soundpad-fd88a8bf.png",
+    "grupo": "ferramentas",
+    "famoso": true,
+    "preco": "Adicionado por ZY",
+    "autor": "ZY",
+    "data": "2027-01-01T06:39:33-03:00"
   }
 ]
