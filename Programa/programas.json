@@ -318,13 +318,12 @@
     "descricao": "Remove por completo o driver da placa de vídeo NVIDIA, AMD ou Intel, para instalar outro do zero.",
     "aviso": "Baixe o driver novo antes de usar. Depois de remover, a tela pode ficar com a resolução baixa até instalar o driver. O ideal é usar em Modo de Segurança e sem internet.",
     "licenca": "",
-    "link": "https://www.wagnardsoft.com/display-driver-uninstaller-ddu",
-    "versao": "Sempre a mais nova",
-    "origem": "site oficial do DDU",
-    "pagina": true,
-    "icone": "ddu.png",
     "autor": "ZY",
-    "data": "2027-01-01T02:06:10-03:00",
+    "data": "2027-01-01T06:34:04-03:00",
+    "link": "https://download.wagnardsoft.com/DDU/DDU%20v18.1.6.4.exe",
+    "versao": "Mais recente",
+    "origem": "site download.wagnardsoft.com",
+    "icone": "ddu.png",
     "grupo": "ferramentas"
   },
   {
