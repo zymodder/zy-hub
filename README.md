@@ -16,7 +16,7 @@
 
 O ZY HUB e o ZY AUX são feitos em **Rust**, uma das linguagens de programação mais leves e rápidas do mundo.
 
-[Como é](#como-é) · [O que tem](#o-que-tem) · [Instalar](#instalar) · [Atualizações](#atualizações) · [Sua conta](#sua-conta) · [Segurança](#segurança) · [Dúvidas](#dúvidas)
+[Como é](#como-é) · [O que tem](#o-que-tem) · [Instalar](#instalar) · [Atualizações](#atualizações) · [Segurança](#segurança) · [Dúvidas](#dúvidas)
 
 </div>
 
@@ -83,6 +83,8 @@ O **Debloat completo** abre o [WinUtil](https://github.com/ChrisTitusTech/winuti
 <details><summary><b>É grátis?</b></summary><br>O ZY HUB é. Alguns programas da lista são pagos ou têm versão de teste, e isso aparece escrito em cada um.</details>
 
 <details><summary><b>Por que o ZY AUX baixa 81 MB na primeira vez?</b></summary><br>É o motor Stockfish, que vem do GitHub oficial dele. O ZY HUB confere se o arquivo é exatamente o original e só baixa uma vez.</details>
+
+<details><summary><b>O ZY HUB abre sozinho quando ligo o PC?</b></summary><br>Sim, escondido no cantinho, perto do relógio. Um clique no ícone abre. Para desligar, use <b>Configurações → Iniciar com o Windows</b>.</details>
 
 <details><summary><b>Minhas configurações somem se eu atualizar ou desinstalar?</b></summary><br>Não. Temas, favoritos, fotos de fundo e a sua conta ficam guardados.</details>
 
