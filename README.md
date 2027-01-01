@@ -76,7 +76,7 @@ Dá para procurar na hora em **Configurações → Procurar atualização**. Se 
 - **Você sabe quem publicou.** Cada item da biblioteca e cada novidade mostra quem da equipe publicou e quando.
 - **Nada escondido.** O que foi feito fica anotado em `%APPDATA%\ZYHUB\log.txt`.
 
-O **Debloat completo** abre o [WinUtil](https://github.com/ChrisTitusTech/winutil), do Chris Titus, baixado do site dele na hora. Crie um ponto de restauração antes de usar.
+O **Debloat completo** abre o [WinUtil](https://github.com/ChrisTitusTech/winutil), do Chris Titus, baixado do site dele na hora. Antes dos scripts que mexem fundo no Windows e não têm Desfazer, o ZY HUB oferece criar um **ponto de restauração**.
 
 ## Dúvidas
 
